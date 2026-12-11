@@ -64,6 +64,11 @@ public class Dungeon
         {
             return false;
         }
+        else if(action != null && isInGame && action.Equals("attack"))
+        {
+            slimeHP --;
+            
+        }
         else
         {
             GenericResponse(error);
